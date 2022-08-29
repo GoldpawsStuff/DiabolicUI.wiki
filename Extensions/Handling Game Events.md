@@ -4,7 +4,7 @@ The main benefit of LibMoreEvents-1.0, is simply put that we can register more e
 
 Also note that this only handles actual game events, and is unrelated to the custom callback system.
 
-## self:RegisterEvent(eventname, callback)
+## MyModule:RegisterEvent(eventname, callback)
 
 ```Lua
 -- @param eventname
