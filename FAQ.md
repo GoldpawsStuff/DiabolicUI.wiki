@@ -9,8 +9,11 @@
 ### **Q:** How can I move my spells around?
 **A:** Hold down `Alt`+`Ctrl`+`Shift` and drag with the mouse.
 
+### **Q:** How do I change my keybinds?
+**A:** Currently using the Blizzard keybind interface. The mapping might be a little confusing. The primary bar is the primary bar. The secondary bar in Diabolic is the bottom left multi action bar in the Blizzard keybind interface. The first six button block on each side of the orbs are the first six and last six buttons of the bar known as the bottom right multi action bar in the Blizzard keybind interface. While the remaining buttons on each side of the orbs are the left and right sidebars, one on each side. A hover bind feature is planned, but I have no current ETA on this.
+
 ### **Q:** Where is the Pet actionbar?
-**A:** Not yet created! Current ETA is sometime during September 2022!
+**A:** Not yet created!
 
 ### **Q:** Where is the Stance/Shapeshift bar?
 **A:** Not yet created! Same as the one above.
@@ -22,13 +25,13 @@
 **A:** Not yet created! Same as the three above, but you can use the addon [SimpleClassPower](https://www.curseforge.com/wow/addons/simpleclasspower) for now. It works seamlessly with the user interface and is available on all download platforms!
 
 ### **Q:** Where is the Covenant button?
-**A:** You can middle-click the minimap to show the Covenant page.
+**A:** You can middle-click the minimap to show the Covenant page. This only applies to Retail.
 
 ### Where is the tracking menu?
 **A:** You can right-click the minimap to show the tracking menu.
 
 ### **Q:** Where and what is the micro menu?
-**A:** The micro menu is the small menu usually located close to the bag buttons in the bottom right corner of the screen, with buttons to open the various game panels like character, guild, dungeon finder and so on. You can access this by clicking the white `+` in the bottom right corner of the screen.
+**A:** The micro menu is the small menu usually located close to the bag buttons in the bottom right corner of the screen, with buttons to open the various game panels like character, guild, dungeon finder and so on. You can access this by clicking the white `+` in the bottom right corner of the screen. If you can't find the white `+` try holding `Shift`or `Ctrl`+`Shift`.
 
 ## Complimentary Addons
 
