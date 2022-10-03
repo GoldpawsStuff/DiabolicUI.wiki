@@ -24,10 +24,13 @@
 ### **Q:** Where are the class resources like combo points?
 **A:** Not yet created! Same as the three above, but you can use the addon [SimpleClassPower](https://www.curseforge.com/wow/addons/simpleclasspower) for now. It works seamlessly with the user interface and is available on all download platforms!
 
+### **Q:** Where is the Calendar button?
+**A:** You can click the clock on the minimap to show the Calendar page. This applies to Retail and Wrath.
+
 ### **Q:** Where is the Covenant button?
 **A:** You can middle-click the minimap to show the Covenant page. This only applies to Retail.
 
-### Where is the tracking menu?
+### **Q:** Where is the tracking menu?
 **A:** You can right-click the minimap to show the tracking menu.
 
 ### **Q:** Where and what is the micro menu?
