@@ -52,5 +52,8 @@
 ### **Q:** My keybinds stops working when I'm in a vehicle
 **A:** This is because you're using Bartender. Open the Bartender menu, choose `Bars` from the menu listing on the left, and *uncheck* the option at the top of the window which (in English) says "Use Blizzard Vehicle UI". This option is responsible for handing the keybinds over to the blizzard bars which we hide, thus this option must be unchecked for keybinds to work with our user interface.
 
+### **Q:** I see some big empty graphics covering my bars when I'm in a vehicle
+**A:** Exact same reason as above.
+
 ### **Q:** My floating combat text and/or on-screen damage text has disappeared
 **A:** Has nothing to do with this user interface, but you can try the following commands to fix it: `/console enableFloatingCombatText 1`, `/console floatingCombatTextCombatDamage 1` and `/console floatingCombatTextCombatHealing 1`.
