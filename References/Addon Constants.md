@@ -26,8 +26,5 @@ It is adviced to only access them in DiabolicUI2 submodules, or after the player
 ### DiabolicUI2.IsRetail
 * **\<boolean\>** 'true' if you're currently playing the live retail version of WoW.
 
-### DiabolicUI2.IsShadowlands
-* **\<boolean\>** 'true' if you're currently playing WoW Shadowlands, or the 9.x patches on any realm. This is only useful when transitioning between expansions.
-
-### DiabolicUI2.IsDragonflight
-* **\<boolean\>** 'true' if you're currently playing WoW Dragonflight, or the 10.x patches on any realm.
+### DiabolicUI2.WoW10
+* **\<boolean\>** 'true' if you're currently playing the 10.x patches on any realm.
