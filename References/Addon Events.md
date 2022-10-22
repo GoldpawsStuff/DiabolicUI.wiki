@@ -28,6 +28,26 @@ ActionBars_SecondaryBar_Updated: secondaryShown
 ### Payload
 * **secondaryShown** \<boolean\> true if the secondary bar is shown.
 
+## ActionBars_PetBar_Updated
+Fires when the pet bar is shown or hidden.
+
+```Json
+ActionBars_PetBar_Updated: petBarShown
+```
+
+### Payload
+* **petBarShown** \<boolean\> true if the pet bar bar is shown.
+
+## ActionBars_StanceBar_Updated
+Fires when the stance bar is shown or hidden.
+
+```Json
+ActionBars_StanceBar_Updated: stanceBarShown
+```
+
+### Payload
+* **petBarShown** \<boolean\> true if the pet bar bar is shown.
+
 ## FontObject_Created
 Fires when a new font object been created.
 
